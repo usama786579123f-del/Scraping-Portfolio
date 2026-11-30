@@ -1,12 +1,12 @@
 {
   "mode": "live",
-  "generated_at": "2026-11-29T14:20:33Z",
+  "generated_at": "2026-11-30T17:01:06Z",
   "window_days": 60,
   "totals": {
-    "permits": 2859,
-    "with_coordinates": 2850,
-    "with_value": 2726,
-    "with_contractor": 1042
+    "permits": 2839,
+    "with_coordinates": 2830,
+    "with_value": 2700,
+    "with_contractor": 1037
   },
   "cities": [
     {
@@ -16,17 +16,19 @@
       "source_url": "https://data.cityofchicago.org/d/ydr8-5enu",
       "window_days": 60,
       "fetched": 1000,
-      "dropped": {},
+      "dropped": {
+        "no_address": 1
+      },
       "warnings": {},
       "duplicates": 0,
       "date_field": "issue_date",
       "status": "ok",
       "error": null,
-      "kept": 1000,
-      "latest_date": "2026-11-27",
+      "kept": 999,
+      "latest_date": "2026-11-29",
       "coverage": {
         "coordinates": 0.995,
-        "value": 0.873,
+        "value": 0.867,
         "contractor": 0.983
       }
     },
@@ -36,19 +38,19 @@
       "state": "WA",
       "source_url": "https://cos-data.seattle.gov/d/76t5-zqzr",
       "window_days": 60,
-      "fetched": 955,
+      "fetched": 936,
       "dropped": {},
       "warnings": {},
       "duplicates": 0,
       "date_field": "issueddate",
       "status": "ok",
       "error": null,
-      "kept": 955,
+      "kept": 936,
       "latest_date": "2026-11-25",
       "coverage": {
         "coordinates": 0.998,
         "value": 0.994,
-        "contractor": 0.062
+        "contractor": 0.059
       }
     },
     {
