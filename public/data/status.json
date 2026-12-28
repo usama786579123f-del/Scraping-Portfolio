@@ -1,12 +1,12 @@
 {
   "mode": "live",
-  "generated_at": "2026-12-27T11:52:15Z",
+  "generated_at": "2026-12-28T14:27:20Z",
   "window_days": 60,
   "totals": {
-    "permits": 2775,
-    "with_coordinates": 2758,
-    "with_value": 2643,
-    "with_contractor": 1011
+    "permits": 2761,
+    "with_coordinates": 2744,
+    "with_value": 2628,
+    "with_contractor": 1010
   },
   "cities": [
     {
@@ -26,8 +26,8 @@
       "latest_date": "2026-12-25",
       "coverage": {
         "coordinates": 0.984,
-        "value": 0.872,
-        "contractor": 0.962
+        "value": 0.871,
+        "contractor": 0.961
       }
     },
     {
@@ -36,7 +36,7 @@
       "state": "WA",
       "source_url": "https://cos-data.seattle.gov/d/76t5-zqzr",
       "window_days": 60,
-      "fetched": 863,
+      "fetched": 849,
       "dropped": {
         "no_address": 1
       },
@@ -45,12 +45,12 @@
       "date_field": "issueddate",
       "status": "ok",
       "error": null,
-      "kept": 862,
-      "latest_date": "2026-12-25",
+      "kept": 848,
+      "latest_date": "2026-12-26",
       "coverage": {
         "coordinates": 0.999,
         "value": 0.995,
-        "contractor": 0.057
+        "contractor": 0.058
       }
     },
     {
